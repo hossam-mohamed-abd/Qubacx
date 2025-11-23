@@ -1,0 +1,206 @@
+/* === MAIN CARD (GLASS STYLE) === */
+.card {
+  min-width: 250px;
+  height: 280px;
+  background: rgba(255, 255, 255, 0.08);  /* glass */
+  border-radius: 32px;
+  padding: 3px;
+  position: relative;
+
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+
+  border: 1px solid rgba(255, 255, 255, 0.18);
+
+  box-shadow: 0 0 25px rgba(0, 200, 255, 0.18);
+  transition: all 0.5s ease-in-out;
+}
+
+/* === MAIL ICON === */
+.card .mail {
+  position: absolute;
+  right: 2rem;
+  top: 1.4rem;
+  background: transparent;
+  border: none;
+}
+
+.card .mail svg {
+  stroke: #00eaff;
+  stroke-width: 3px;
+  transition: .25s ease;
+}
+
+.card .mail svg:hover {
+  stroke: #009ac7;
+}
+
+/* === IMAGE CONTAINER === */
+.card .profile-pic {
+  position: absolute;
+  width: calc(100% - 6px);
+  height: calc(100% - 6px);
+  top: 3px;
+  left: 3px;
+  border-radius: 29px;
+  z-index: 1;
+  border: 0px solid transparent;
+  overflow: hidden;
+  
+  transition: all 0.5s ease-in-out 0.2s,
+              z-index 0.5s ease-in-out 0.2s;
+}
+
+.card .profile-pic img {
+  object-fit: cover;
+  width: 100%;
+  height: 100%;
+  object-position: center;
+  transition: all 0.5s ease-in-out 0s;
+}
+
+/* === BOTTOM PANEL === */
+.card .bottom {
+  position: absolute;
+  bottom: 3px;
+  left: 3px;
+  right: 3px;
+
+  background: rgba(0, 20, 40, 0.55);   /* glass dark */
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+
+  border-radius: 29px;
+  border: 1px solid rgba(0, 217, 255, 0.17);
+
+  top: 80%;
+  z-index: 2;
+
+  box-shadow: inset 0 0 25px rgba(0, 217, 255, 0.15);
+
+  overflow: hidden;
+  transition: all 0.5s cubic-bezier(0.645, 0.045, 0.355, 1);
+}
+
+.card .bottom .content {
+  position: absolute;
+  bottom: 0;
+  left: 1.5rem;
+  right: 1.5rem;
+  height: 160px;
+}
+
+.card .bottom .content .name {
+  display: block;
+  font-size: 1.2rem;
+  color: #ffffff;
+  font-weight: bold;
+}
+
+.card .bottom .content .about-me {
+  display: block;
+  font-size: 0.9rem;
+  color: #c7f4ff;
+  margin-top: 1rem;
+}
+
+/* === FOOTER (Likes + Author) === */
+.card .bottom .bottom-bottom {
+  position: absolute;
+  bottom: 0.5rem;
+  left: 1.5rem;
+  right: 1.5rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+/* AUTHOR BUTTON */
+.card .bottom .bottom-bottom .button {
+  background: rgba(255,255,255,0.85);
+  color: #0078a0;
+  border: none;
+  border-radius: 20px;
+  font-size: 0.65rem;
+  padding: 0.4rem 0.7rem;
+  backdrop-filter: blur(10px);
+
+  box-shadow: 0 0 10px rgba(0,217,255,0.25);
+}
+
+.card .bottom .bottom-bottom .button:hover {
+  background: #00cfff;
+  color: white;
+}
+
+/* === HOVER EFFECTS (unchanged animations) === */
+.card:hover {
+  border-top-left-radius: 55px;
+}
+
+/* Image turns to small circle */
+.card:hover .profile-pic {
+  width: 100px;
+  height: 100px;
+  aspect-ratio: 1;
+  top: 10px;
+  left: 10px;
+  border-radius: 50%;
+  z-index: 3;
+
+  border: 5px solid rgba(0, 220, 255, 0.8);
+  box-shadow: 0 0 20px rgba(0,220,255,0.4);
+}
+
+/* zoom the avatar preview */
+.card:hover .profile-pic img {
+  transform: scale(2.5);
+  object-position: 0px 25px;
+  transition-delay: 0.35s;
+}
+
+/* Slide up */
+.card:hover .bottom {
+  top: 20%;
+  border-radius: 90px 29px 29px 29px;
+  transition-delay: 0.2s;
+}
+
+/* === LIKE BOX (Glass + Blue) === */
+.likes-box {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+
+  background: rgba(255, 255, 255, 0.08);
+  border-radius: 14px;
+  padding: 6px 12px;
+
+  border: 1px solid rgba(255,255,255,0.22);
+
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+
+  transition: .25s ease;
+}
+
+.likes-box svg {
+  width: 20px;
+  stroke: #ffffff;
+  transition: .25s ease;
+}
+
+.likes-box:hover {
+  background: rgba(0, 217, 255, 0.22);
+  box-shadow: 0 0 15px rgba(0,217,255,0.3);
+}
+
+.likes-box:hover svg {
+  stroke: #00d9ff;
+}
+
+.likes-box span {
+  color: white;
+  font-weight: 600;
+  font-size: 0.85rem;
+}

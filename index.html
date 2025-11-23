@@ -1,0 +1,427 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <!-- Basic page settings -->
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <!-- Google Fonts preload -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Science+Gothic:wght@100..900&display=swap"
+      rel="stylesheet"
+    />
+    <!-- CSS files -->
+    <link rel="stylesheet" href="bootstrap/bootstrap.min.css" />
+    <link rel="stylesheet" href="css/base.css" />
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="stylesheet" href="css/test.css" />
+  </head>
+  <body>
+    <!-- Header: main navigation -->
+    <header class="header">
+      <nav class="navbar">
+        <!-- Logo block -->
+        <div class="logo">
+          <svg
+            class="logo-icon"
+            viewBox="0 0 32 32"
+            fill="none"
+            xmlns="http://www.w3.org/2000/svg"
+          >
+            <rect
+              x="4"
+              y="4"
+              width="24"
+              height="24"
+              rx="4"
+              stroke="#00D9FF"
+              stroke-width="2"
+              fill="none"
+            />
+            <line
+              x1="4"
+              y1="28"
+              x2="28"
+              y2="4"
+              stroke="#00D9FF"
+              stroke-width="2"
+            />
+          </svg>
+          <span class="logo-text">QUBAC</span>
+        </div>
+
+        <!-- Navigation menu -->
+        <ul class="nav-menu">
+          <!-- Dropdown: Learn -->
+          <li class="nav-dropdown">
+            <a>Learn</a>
+            <div class="nav-dropdown-content">
+              <div class="glass-bg-width-temp"></div>
+              <div class="glass-bg">
+                <a>Tracks</a>
+                <a>Courses</a>
+                <a>Quizzes</a>
+                <a>Exams</a>
+                <a>Certificates</a>
+                <a>AI Placement Test</a>
+              </div>
+            </div>
+          </li>
+
+          <!-- Dropdown: Library -->
+          <li class="nav-dropdown">
+            <a>Library</a>
+            <div class="nav-dropdown-content">
+              <div class="glass-bg-width-temp"></div>
+              <div class="glass-bg">
+                <a>University</a>
+                <a>General</a>
+                <a>Upload</a>
+              </div>
+            </div>
+          </li>
+
+          <!-- Dropdown: Projects -->
+          <li class="nav-dropdown">
+            <a>Projects</a>
+            <div class="nav-dropdown-content">
+              <div class="glass-bg-width-temp"></div>
+              <div class="glass-bg">
+                <a>Explore</a>
+                <a>Track Ranking</a>
+                <a>Competitions</a>
+              </div>
+            </div>
+          </li>
+
+          <!-- Dropdown: Community -->
+          <li class="nav-dropdown">
+            <a>Community</a>
+            <div class="nav-dropdown-content">
+              <div class="glass-bg-width-temp"></div>
+              <div class="glass-bg">
+                <a>Ask Expert</a>
+                <a>Posts</a>
+                <a>Rooms</a>
+                <a>Groups</a>
+                <a>Mentors</a>
+                <a>Events</a>
+              </div>
+            </div>
+          </li>
+
+          <!-- Dropdown: Career -->
+          <li class="nav-dropdown">
+            <a>Career</a>
+            <div class="nav-dropdown-content">
+              <div class="glass-bg-width-temp"></div>
+              <div class="glass-bg">
+                <a>Jobs</a>
+                <a>Internships</a>
+                <a>Companies</a>
+                <a>Market</a>
+              </div>
+            </div>
+          </li>
+
+          <!-- Dropdown: AI -->
+          <li class="nav-dropdown">
+            <a>AI</a>
+            <div class="nav-dropdown-content">
+              <div class="glass-bg-width-temp"></div>
+              <div class="glass-bg">
+                <a>Advisor</a>
+                <a>Study</a>
+                <a>Summaries</a>
+                <a>Revision</a>
+                <a>Skills</a>
+                <a>Navigator</a>
+              </div>
+            </div>
+          </li>
+
+          <li><a href="#About">About</a></li>
+        </ul>
+
+        <!-- Actions: theme toggle and login -->
+        <div class="nav-actions">
+          <!-- Theme toggle button -->
+          <button id="theme-toggle" class="icon-toggle">
+            <div class="icon sun"></div>
+          </button>
+          <button class="login-btn">Login</button>
+        </div>
+      </nav>
+    </header>
+
+    <!-- Background wrapper -->
+    <main class="wrapper">
+      <!-- HERO SECTION -->
+      <section class="hero">
+        <section
+          class="section1-defination rounded-bottom-4 container-fluid px-5 justify-content-between py-4 row"
+        >
+          <!-- Left university image -->
+          <div
+            class="section1-university-image h-100 col-md-3 d-sm-none d-md-none d-lg-block"
+          >
+            <img
+              class="h-100 ms-auto w-auto"
+              src="image/Universities.png"
+              alt=""
+            />
+          </div>
+
+          <!-- Center text block with typing text -->
+          <div
+            class="section1-text col-md-6 px-4 d-flex flex-column justify-content-center pt-4 gap-2 align-items-center text-center"
+          >
+            <h1>
+              <span class="typing-text" id="typingText"></span>
+            </h1>
+
+            <p>
+              Unified books, smart learning paths, verified projects, AI
+              guidance, and student competitions — all in one place.
+            </p>
+            <a class="hero-btn deluxe">Get Started</a>
+          </div>
+
+          <!-- Right AI image -->
+          <div
+            class="col-md-3 h-100 section1-ai-image d-sm-none d-md-none d-lg-block"
+          >
+            <img class="h-100 me-auto w-auto" src="image/ai_2.png" alt="" />
+          </div>
+        </section>
+        <!-- Section: Categories block -->
+        <section class="section2-categories">
+          <div class="container">
+            <!-- Main center icon for the categories section -->
+            <div class="center-img">
+              <img src="image/iconCategories.jpeg" />
+            </div>
+
+            <!-- Category: Universities -->
+            <div class="item">
+              <img src="image/UniversitiesCategories.png" />
+            </div>
+
+            <!-- Category: Tracks -->
+            <div class="item">
+              <img src="image/trackCategories.png" />
+            </div>
+
+            <!-- Category: Courses -->
+            <div class="item">
+              <img src="image/CoursesCategories.png" />
+            </div>
+
+            <!-- Category: AI Advisor -->
+            <div class="item">
+              <img src="image/AiadnisorCategories.png" />
+            </div>
+
+            <!-- Category: Careers -->
+            <div class="item">
+              <img src="image/careersCategories.png" />
+            </div>
+
+            <!-- Category: Library -->
+            <div class="item">
+              <img src="image/libraryCategories.png" />
+            </div>
+
+            <!-- Category: Projects -->
+            <div class="item">
+              <img src="image/projectCategories.png" />
+            </div>
+
+            <!-- Category: Quizzes -->
+            <div class="item">
+              <img src="image/quizizesCategories.png" />
+            </div>
+          </div>
+        </section>
+        <!-- Section: footer -->
+        <section class="section3-footer pt-5 px-3">
+          <!-- projects & Ai  -->
+          <div class="projects-ai- row container-fluid d-flex gap-3">
+            <!-- chat ai  -->
+            <div class="col-sm-12 col-md-4 col-lg-3 chat-container">
+              <h2 class="text-white-50 mb-3">Ai Advisor</h2>
+              <ul class="chat">
+                <li class="message left">
+                  <img class="logo" src="image/studentChat.apng" alt="" />
+                  <p>Hi, what can you help me with?</p>
+                </li>
+                <li class="message right">
+                  <img class="logo" src="image/ai_chat.jpg" alt="" />
+                  <p>I can explain your lessons and answer your questions.</p>
+                </li>
+                <li class="message right">
+                  <img class="logo" src="image/ai_chat.jpg" alt="" />
+                  <p>I can summarize books and simplify difficult topics.</p>
+                </li>
+                <li class="message right">
+                  <img class="logo" src="image/ai_chat.jpg" alt="" />
+                  <p>
+                    I can also recommend your best learning track based on your
+                    level.
+                  </p>
+                </li>
+                <li class="message left">
+                  <img class="logo" src="image/studentChat.apng" alt="" />
+                  <p>Great! This is exactly what I need. Let's start.</p>
+                </li>
+              </ul>
+              <div class="ai-input-wrapper">
+                <input
+                  type="text"
+                  class="text_input"
+                  placeholder="Message..."
+                />
+                <button class="send-btn">
+                  <svg class="send-icon" viewBox="0 0 24 24" fill="none">
+                    <path
+                      d="M3 12L21 3L14 21L11 13L3 12Z"
+                      stroke="white"
+                      stroke-width="2"
+                      stroke-linejoin="round"
+                    />
+                  </svg>
+                </button>
+              </div>
+            </div>
+            <!-- projects  -->
+            <div class="project-card-section pt-2 col-sm-12 col-md-7 col-lg-8">
+              <h2 class="text-white-50 mb-3">Featured Project</h2>
+              <div class="projects row container-fluid">
+                <div class="p-1 col-sm-12 col-md-6 col-lg-4">
+                  <div class="card">
+                    <div class="profile-pic">
+                      <img src="image/cardAiattend.png" alt="" />
+                    </div>
+                    <div class="bottom">
+                      <div class="content">
+                        <span class="name">Smart Attendance</span>
+                        <span class="about-me"
+                          >AI-powered attendance using face recognition and QR
+                          validation
+                        </span>
+                      </div>
+                      <div class="bottom-bottom">
+                        <div class="likes-box">
+                          <div class="like-icon">
+                            <svg viewBox="0 0 24 24" fill="none">
+                              <path
+                                d="M12 21s-7-4.35-7-10a4 4 0 0 1 8 0 4 4 0 0 1 8 0c0 5.65-7 10-7 10z"
+                                stroke="white"
+                                stroke-width="2"
+                                stroke-linecap="round"
+                                stroke-linejoin="round"
+                              />
+                            </svg>
+                          </div>
+                          <span class="like-count">3967</span>
+                        </div>
+
+                        <button class="button">Hossam Mohamed</button>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="p-1 col-sm-12 col-md-6 col-lg-4">
+                  <div class="card">
+                    <div class="profile-pic">
+                      <img src="image/projectCyber.jpg" alt="" />
+                    </div>
+                    <div class="bottom">
+                      <div class="content">
+                        <span class="name">Cyber Log Watch</span>
+                        <span class="about-me"
+                          >Detects suspicious server activity and highlights
+                          potential attacks
+                        </span>
+                      </div>
+                      <div class="bottom-bottom">
+                        <div class="likes-box">
+                          <div class="like-icon">
+                            <svg viewBox="0 0 24 24" fill="none">
+                              <path
+                                d="M12 21s-7-4.35-7-10a4 4 0 0 1 8 0 4 4 0 0 1 8 0c0 5.65-7 10-7 10z"
+                                stroke="white"
+                                stroke-width="2"
+                                stroke-linecap="round"
+                                stroke-linejoin="round"
+                              />
+                            </svg>
+                          </div>
+                          <span class="like-count">1254</span>
+                        </div>
+
+                        <button class="button">Sara Mostafa</button>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="p-1 col-sm-12 col-md-6 col-lg-4">
+                  <div class="card">
+                    <div class="profile-pic">
+                      <img src="image/projectFoodOrders.jpg" alt="" />
+                    </div>
+                    <div class="bottom">
+                      <div class="content">
+                        <span class="name">Food Orders</span>
+                        <span class="about-me"
+                          >Online system for restaurant orders and delivery
+                        </span>
+                      </div>
+                      <div class="bottom-bottom">
+                        <div class="likes-box">
+                          <div class="like-icon">
+                            <svg viewBox="0 0 24 24" fill="none">
+                              <path
+                                d="M12 21s-7-4.35-7-10a4 4 0 0 1 8 0 4 4 0 0 1 8 0c0 5.65-7 10-7 10z"
+                                stroke="white"
+                                stroke-width="2"
+                                stroke-linecap="round"
+                                stroke-linejoin="round"
+                              />
+                            </svg>
+                          </div>
+                          <span class="like-count">463</span>
+                        </div>
+
+                        <button class="button">Mariam Fadel</button>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- community & career -->
+          <div></div>
+        </section>
+      </section>
+
+      <img src="image/whitemodeBackground.jpg" class="main-img" />
+      <div class="blur"></div>
+
+      <div class="lens">
+        <img src="image/whitemodeBackground.jpg" class="lens-img" />
+      </div>
+    </main>
+    <!-- glass shatter effect -->
+    <div id="shatter-layer"></div>
+
+    <script src="bootstrap/bootstrap.bundle.min.js"></script>
+    <script src="js/main.js"></script>
+  </body>
+</html>
